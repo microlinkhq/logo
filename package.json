@@ -6,7 +6,7 @@
   "dependencies": {
     "@emotion/react": "~11.14.0",
     "@emotion/styled": "~11.14.0",
-    "framer-motion": "14",
+    "framer-motion": "15",
     "microlink.io": "~1.1.4",
     "next": "15",
     "react": "~19.1.0",
